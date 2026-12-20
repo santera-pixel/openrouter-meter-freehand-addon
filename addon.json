@@ -1,0 +1,15 @@
+{
+  "id": "openrouter-meter",
+  "name": "OpenRouter meter",
+  "version": "1.0.0",
+  "kind": "module",
+  "card": false,
+  "description": "OpenRouter credits, limits and usage meter for FreeHand: the bar above the composer, the account card and the Usage tab.",
+  "python": "addon.py",
+  "service_labels": [{ "contains": "openrouter.ai", "label": "OpenRouter" }],
+  "web": {
+    "scripts": ["or-meter.js", "or-meter-account.js", "tokens.js"],
+    "styles": ["or-meter.css"]
+  },
+  "requires": {}
+}
